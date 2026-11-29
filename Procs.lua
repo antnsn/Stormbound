@@ -8,5 +8,12 @@ Bound.InstallProcWatch(ns, {
 	{ key = "maelstrom", spell = 408505, talent = 408498, name = "Maelstrom Weapon",
 		icon = "Interface\\Icons\\Spell_Shaman_MaelstromWeapon", max = 5,
 		explain = "Your melee hits store up to 5 charges; each makes your next Lightning Bolt, Chain Lightning or healing wave faster. Five pips and a glow: cast now.",
-		point = { "CENTER", "UIParent", "CENTER", 0, -120 } },
+		point = { "CENTER", "UIParent", "CENTER", 0, -120 },
+		-- the painted hammer with Blender lightning (tools/maelstrom_art): a bolt per charge, moving at five
+		art = {
+			size = 64,
+			stages = { ns.MEDIA .. "Maelstrom1", ns.MEDIA .. "Maelstrom2", ns.MEDIA .. "Maelstrom3", ns.MEDIA .. "Maelstrom4" },
+			loop = { file = ns.MEDIA .. "MaelstromLoop", cols = 16, rows = 8, frames = 96, duration = 4 },
+			explain = "A painted hammer: one bolt of lightning per charge, and at five they all move. Untick for the game's icon with pips.",
+		} },
 })

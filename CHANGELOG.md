@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Maelstrom Weapon, painted**: a painted hammer with 3D lightning, one bolt per charge; at five they all move and a halo flashes. **Painted Maelstrom Weapon** on the Procs page switches back to the icon and pips. From LibBound 48's proc art.
+
 ## 0.2.2 beta 1
 
 - **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.
