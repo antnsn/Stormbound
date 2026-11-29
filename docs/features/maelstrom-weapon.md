@@ -23,4 +23,4 @@ It shows only when you have the talent. Move it with `/storm unlock`.
 
 ## Settings
 
-In `/storm`, page **Extras**, section **Procs**: **Show Maelstrom Weapon** (on by default).
+In `/storm`, page **Procs**: **Show Maelstrom Weapon** (on by default).
