@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1
 
 - The proc switches have their own **Procs** page; on the Extras page the text ran into the buttons at the bottom.
 
