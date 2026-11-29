@@ -31,6 +31,7 @@ Stormbound gives you one button per element with the totem that stands and its t
 - **Press Escape**: beside the game menu you get Astral Recall, Water Breathing, Water Walking and your Hearthstone.
 
 ## Also in it
+- **Maelstrom Weapon**: your charges under a movable icon, in combat too (drawn by the game), with a glow at five. Extras page.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for.
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
 - **Camp Benefits**: a countdown before the campfire buff runs out, and which ticked camp features it lacks.

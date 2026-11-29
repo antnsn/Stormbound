@@ -20,4 +20,5 @@ Totems.lua
 Reagents.lua
 Travel.lua
 Cure.lua
+Procs.lua
 Options.lua
