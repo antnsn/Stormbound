@@ -61,6 +61,10 @@ Stormbound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.1
+
+- The proc switches have their own **Procs** page; on the Extras page the text ran into the buttons at the bottom.
+
 ### 0.2.0
 
 - **Maelstrom Weapon**: your charges under a movable icon, in combat too (drawn by the game), with a glow at five. Extras page. From LibBound's new proc watch.
