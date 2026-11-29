@@ -61,6 +61,10 @@ Stormbound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.2 beta 2
+
+- **Maelstrom Weapon, painted**: a painted hammer with 3D lightning, one bolt per charge; at five they all move and a halo flashes. **Painted Maelstrom Weapon** on the Procs page switches back to the icon and pips. From LibBound 48's proc art.
+
 ### 0.2.2 beta 1
 
 - **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.
