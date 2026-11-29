@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - **Maelstrom Weapon**: your charges under a movable icon, in combat too (drawn by the game), with a glow at five. Extras page. From LibBound's new proc watch.
 
