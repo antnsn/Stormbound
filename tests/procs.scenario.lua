@@ -17,8 +17,8 @@ if m == "talent" then
 	wb.check(wb.shown(name), "talent known: shown (the game shows the buff inside)")
 	wb.slash("/storm")
 	local idx
-	for i, p in ipairs(ns.optionsState.pages) do if p.title == "Extras" then idx = i end end
-	wb.check(idx, "the Extras page is there")
+	for i, p in ipairs(ns.optionsState.pages) do if p.title == "Procs" then idx = i end end
+	wb.check(idx, "the Procs page is there")
 	ns.optionsState.Select(idx)
 	local toggle = false
 	for _, f in ipairs(wb.frames()) do
@@ -26,7 +26,7 @@ if m == "talent" then
 			if r.__text == "Show Maelstrom Weapon" and r:IsVisible() then toggle = true end
 		end
 	end
-	wb.check(toggle, "the Extras page has the Maelstrom Weapon switch")
+	wb.check(toggle, "the Procs page has the Maelstrom Weapon switch")
 elseif m == "notalent" then
 	wb.check(not wb.shown(name), "no Maelstrom Weapon talent: hidden")
 elseif m == "off" then
