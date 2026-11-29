@@ -1,4 +1,4 @@
---@moods: talent notalent off unlock combat
+--@moods: talent notalent off unlock combat reset
 -- Maelstrom Weapon (Procs.lua, LibBound ProcWatch): a frame the game fills in through native aura
 -- containers; shown out of combat when the talent is known and the watch is on
 local T = dofile(wb.dir .. "/tests/_shaman.lua")
@@ -38,6 +38,10 @@ elseif m == "unlock" then
 	wb.check(w.sample:IsShown(), "with its sample icon")
 	wb.slash("/storm lock")
 	wb.check(not w.sample:IsShown(), "locked again: the sample goes")
+elseif m == "reset" then
+	ns.db.maelstromPoint = { "CENTER", "UIParent", "CENTER", 300, 300 }
+	ns.ResetPositions()
+	wb.expect("Reset positions brings it back", ns.db.maelstromPoint[5], -120)
 elseif m == "combat" then
 	wb.combat(true)
 	wb.fire("SPELLS_CHANGED")
