@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.2 beta 2
 
 - **Maelstrom Weapon, painted**: a painted hammer with 3D lightning, one bolt per charge; at five they all move and a halo flashes. **Painted Maelstrom Weapon** on the Procs page switches back to the icon and pips. From LibBound 48's proc art.
 
