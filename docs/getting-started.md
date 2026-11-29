@@ -57,7 +57,7 @@ Set a buff key on the **Extras** page, and one key press casts what those cards 
 
 ## 5. Put the frames where you want them
 
-1. Type `/storm unlock`, Shift-click the minimap button, or click **Unlock frames** at the bottom of the options window.
+1. Type `/storm unlock`, Shift-click the minimap button, or click **Unlock frames** at the bottom of the options window. The window steps aside while you drag and comes back when you lock.
 2. Drag each frame where you want it. Scroll the mouse wheel over a frame to resize it.
 3. Click **Lock** on the bar at the top of the screen, or type `/storm lock`.
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.
+
 ## 0.2.1
 
 - The proc switches have their own **Procs** page; on the Extras page the text ran into the buttons at the bottom.
