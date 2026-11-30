@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Painted procs without stacks** (Clearcasting) show even when the game hands the picture over late: before, the game's icon stayed for good. From LibBound.
+- **/storm procs** prints what the proc watches set up, for bug reports. From LibBound.
 - Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
 
 ## 0.2.4

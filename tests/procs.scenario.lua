@@ -61,7 +61,7 @@ elseif m == "art" then
 	wb.expect("the plain frame is 44 px wide", (wb.frame(name):GetWidth()), 44)
 	-- a picture setup that failed or came out partial: the plain icon, whatever the switch says
 	ns.db.maelstromArt = true
-	w.artOK = false
+	w.artOK, w.artDone = false, false -- the setup failed (not only late)
 	wb.fire("SPELLS_CHANGED")
 	wb.check(w.classic:IsShown() and not w.artHolder:IsShown(), "art setup failed: the icon and pips stay")
 elseif m == "plain" then
