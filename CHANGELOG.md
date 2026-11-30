@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.5
 
-- **Painted procs without stacks** (Clearcasting) show even when the game hands the picture over late: before, the game's icon stayed for good. From LibBound.
+- **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.
 - **/storm procs** prints what the proc watches set up, for bug reports. From LibBound.
 - Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
 
