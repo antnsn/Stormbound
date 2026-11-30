@@ -32,6 +32,7 @@ Stormbound gives you one button per element with the totem that stands and its t
 
 ## Also in it
 - **Maelstrom Weapon**: a painted hammer with a bolt of lightning per charge, in combat too (drawn by the game); at five the lightning moves and a halo flashes. Or the plain icon with pips. Procs page.
+- **Clearcasting (Elemental Focus)**: a painted star of light while your next damage spell is free, in combat too. Procs page, sound optional.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for.
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
 - **Camp Benefits**: a countdown before the campfire buff runs out, and which ticked camp features it lacks.
