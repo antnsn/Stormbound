@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.
+
 ## 0.2.3
 
 - **Clearcasting (Elemental Focus)** on the Procs page: a painted hand holding a star of light while your next damage spell is free, in combat too (drawn by the game). Or the plain icon with its time left; a sound if you like.
