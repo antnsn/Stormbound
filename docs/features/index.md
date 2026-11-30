@@ -20,3 +20,4 @@ Stormbound does a few shaman jobs for you. Each page below covers one of them: w
 - [Cure](cure.html): a grid of your group that lights up when someone has Poison or a Disease you can remove.
 - [Skins](skins.html): Storm, Blizzard or Flat, to match the rest of your UI.
 - [Maelstrom Weapon](maelstrom-weapon.html): your Maelstrom Weapon charges, in combat too, drawn by the game.
+- [Clearcasting](clearcasting.html): Elemental Focus's free spell, in combat too, drawn by the game.

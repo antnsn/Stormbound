@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Clearcasting (Elemental Focus)** on the Procs page: a painted hand holding a star of light while your next damage spell is free, in combat too (drawn by the game). Or the plain icon with its time left; a sound if you like.
+
 ## 0.2.2
 
 - The two 0.2.2 betas below as a full release: the **painted Maelstrom Weapon** and **Unlock frames** stepping the options window aside.
