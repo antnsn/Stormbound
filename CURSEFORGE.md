@@ -63,6 +63,12 @@ Stormbound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.5
+
+- **Painted Clearcasting shows in game now**: Forever blocked part of its setup (a script hook on the game's aura button), so the game's own icon showed instead. From LibBound.
+- **/storm procs** prints what the proc watches set up, for bug reports. From LibBound.
+- Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
+
 ### 0.2.4
 
 - **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.
