@@ -31,6 +31,7 @@ Stormbound gives you one button per element with the totem that stands and its t
 - **Press Escape**: beside the game menu you get Astral Recall, Water Breathing, Water Walking and your Hearthstone.
 
 ## Also in it
+- **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Maelstrom Weapon**: a painted hammer with a bolt of lightning per charge, in combat too (drawn by the game); at five the lightning moves and a halo flashes. Or the plain icon with pips. Procs page.
 - **Clearcasting (Elemental Focus)**: a painted star of light while your next damage spell is free, in combat too. Procs page, sound optional.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for.

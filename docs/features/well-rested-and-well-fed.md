@@ -42,3 +42,9 @@ In `/storm`, page **Extras**, sections **Well-Rested** and **Well Fed**. Both ha
 **The rebuff warning waits** until you are out of combat and alive.
 
 **Right after logging in or zoning**, the cards wait a few seconds, so they don't claim a buff is gone before the game has listed your buffs.
+
+## Riding and in town
+
+On the **Skin** page, under **General**: **Hide buff cards while mounted** and **Hide them in
+cities and inns** (both off by default). While one applies, every buff card and its warnings
+wait; a warning that was due comes when you get off or leave town.
