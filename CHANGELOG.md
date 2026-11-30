@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.3
 
 - **Clearcasting (Elemental Focus)** on the Procs page: a painted hand holding a star of light while your next damage spell is free, in combat too (drawn by the game). Or the plain icon with its time left; a sound if you like.
 
