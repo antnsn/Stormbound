@@ -74,14 +74,14 @@ if m == "choice" then
 	wb.state.spells[8143] = "Tremor Totem"
 	wb.fire("SPELLS_CHANGED")
 	wb.slash("/storm") -- reopen
+	-- LibBound 64: a choice control carries its values; the list was refilled on reopen
 	local found = false
 	for _, c in ipairs(wb.ns.optionsState.controls) do
-		if c.Sync and c.GetText then
-			local t = c.__text or ""
-			if t:find("Last used", 1, true) or t:find("Totem", 1, true) then found = true end
+		if c.values and c.GetValueText then
+			for _, v in ipairs(c.values) do if v == "Tremor Totem" then found = true end end
 		end
 	end
-	wb.check(found, "the totem selectors are there")
+	wb.check(found, "the totem selectors are there, with the totem learned since")
 	local list = {}
 	for _, n in ipairs(wb.ns.KnownTotems("earth")) do list[#list + 1] = n end
 	wb.check(table.concat(list, ","):find("Tremor Totem", 1, true), "a newly learned totem is known")
