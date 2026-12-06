@@ -23,6 +23,10 @@ For example, the totem items card says: "You need the element's totem item in yo
 
 The rest of a tooltip stays when explanations are off: the totem's name, what a click drops, "Click to cast (out of combat)".
 
+### Dismiss a card
+
+Right-click a card to make it go away until the problem is fixed. It stays away through a fight, a ride or a trip through town; once the problem is fixed (the buff is back up, for example), the dismissal is over and the card comes back the next time it is needed. A right-click never casts. Left clicks on a card still cast where the card casts, and otherwise go through to whatever is behind it. `/storm unlock` shows dismissed cards too, so you can place them.
+
 ## Settings
 
 In `/storm`, page **Skin**, section **General**:
