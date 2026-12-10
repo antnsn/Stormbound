@@ -59,6 +59,8 @@ The bottom of the page lists your ignored debuffs.
 Yes. Clicking cells and the keys work in combat. The grid also follows players joining, leaving and moving between raid groups during a fight.
 
 **Layout changes wait for the end of combat.**
+In a battleground the game hides debuffs from addons even out of combat, so the grid stays up there: its cells still show who has one. The list, the tooltips and the sound can't see them then.
+
 Switching between grid and list, cell size, cells per row and pets change after combat.
 
 **Combat hides debuff details on Forever.**
