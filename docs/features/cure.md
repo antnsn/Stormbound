@@ -45,7 +45,7 @@ In `/storm`, page **Cure**:
 | Only in combat or when someone needs it | On | Out of combat the frame hides until someone has a debuff you can remove, so it isn't up in town. In combat it's always there. |
 | Names in cells (26 px and up) | Off | Three letters of each name, from 26 px cells up. |
 | Grid or list | Grid | Grid: a cell per group member that follows the roster in combat. List: a row per afflicted player. |
-| Grid: cells per row | 5 | 1 to 10. |
+| Grid: cells per row | 5 | 1 to 10. A big group widens it so the grid stays at most five rows high (40 players: four rows of ten). |
 | Grid: cell size | 22 px | 14 to 40 px. |
 | List: rows | 5 | 1 to 10. |
 | Cure Poison (key) | Not set | Cure Poison on the player under your mouse, else your target. Works in combat. |
