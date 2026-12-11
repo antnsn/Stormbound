@@ -21,3 +21,4 @@ Stormbound does a few shaman jobs for you. Each page below covers one of them: w
 - [Skins](skins.html): Storm, Blizzard or Flat, to match the rest of your UI.
 - [Maelstrom Weapon](maelstrom-weapon.html): your Maelstrom Weapon charges, in combat too, drawn by the game.
 - [Clearcasting](clearcasting.html): Elemental Focus's free spell, in combat too, drawn by the game.
+- [DoT timers](dots.html): your Flame Shock on the target with the time left, as bars or a timeline.
