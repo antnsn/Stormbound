@@ -64,6 +64,21 @@ Stormbound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.3.0
+
+- **Right-click the totem bar's edge to minimize it** into a small dock shared by all Bound addons: click the dock for the list, click a name to bring the bar back, drag it to move it, right-click it to open upward or downward. A right-click on a totem still destroys it. From LibBound 77-80.
+- **The cure frame's background and border can be turned off** (option **Background and border**). The class outlines are thicker and the cells sit further apart. From LibBound 76.
+- **Class colours in the grid.** Each cell has an outline in the player's class colour, as in Decursive; yours is thicker. From LibBound 75.
+- **A click removes the debuff from the player you click.** It used to land on you. From LibBound 74.
+- **Players out of range are clearer.** Their cell is nearly gone, and out of combat a click on it does nothing (in combat the game doesn't let addons change that). From LibBound 74.
+- **Grid rows line up.** The rows no longer step down like a staircase. From LibBound 73.
+- **Grid ordered like Decursive.** In a raid your own group comes first, then the next groups; cells sit a little further apart. From LibBound 72.
+- **The grid's box grows with it.** When people join in combat, the new rows stay inside the box. From LibBound 71.
+- **Debuffs show in battlegrounds.** There the game hides debuffs from addons even out of combat; the frame used to see nobody and hide itself. Now the grid stays up and shows them. From LibBound 70.
+- **The grid fits a raid.** Cells per row widens in a big group so the grid stays at most five rows high: a 40-player battleground is four rows of ten, not fourteen rows of three. From LibBound 69.
+- `/storm cleanse` prints what the frame sees (spells, each cell's unit and click, every debuff in the group) and saves it, for bug reports. From LibBound 68.
+- **No reminders while you're dead.** Cards stay hidden while you're dead or running back as a spirit, and come back once you're alive. From LibBound 67.
+
 ### 0.2.7
 
 - **Options look clearer.** A choice with a few short values shows them side by side, a longer list opens as a dropdown. Sliders show their range, and a click on the number lets you type one. **Reset positions** asks for a second click. From LibBound 63-64.

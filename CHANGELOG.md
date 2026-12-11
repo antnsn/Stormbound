@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - **Right-click the totem bar's edge to minimize it** into a small dock shared by all Bound addons: click the dock for the list, click a name to bring the bar back, drag it to move it, right-click it to open upward or downward. A right-click on a totem still destroys it. From LibBound 77-80.
 - **The cure frame's background and border can be turned off** (option **Background and border**). The class outlines are thicker and the cells sit further apart. From LibBound 76.
