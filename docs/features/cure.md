@@ -17,9 +17,10 @@ New and not in a CurseForge release yet. It is listed under **Unreleased** in th
 - **Click** a cell or row: **Cure Poison** (Poison) on that player.
 - **Right-click**: **Cure Disease** (Disease).
 - **Grid** (the default): one small cell per group member, like Decursive. A cell lights up in the debuff's colour (green Poison, brown Disease) with its icon and stack count.
+- In a raid your own group comes first, then the groups after it. Each cell has an outline in the player's class colour; yours is thicker.
 - **List**: one row per player who has something you can remove.
 - **Two keys**: one for Cure Poison, one for Cure Disease. Each casts on whoever is under your mouse: a grid cell, a list row, or any raid or party frame. With nothing under the mouse, it casts on your target.
-- Players out of range are dimmed. A sound plays when someone new needs it.
+- Players out of range fade almost away, and out of combat a click on them does nothing. In combat it still casts: the game doesn't let addons change that there. A sound plays when someone new needs it.
 - An **ignore list** hides debuffs you don't want to see.
 - The frame shows up once you know the spell.
 
@@ -39,7 +40,7 @@ In `/storm`, page **Cure**:
 | --- | --- | --- |
 | Show the cure frame | On | The grid or list. |
 | Include pets | Off | Adds group pets. |
-| Dim players out of range | On | |
+| Dim players out of range | On | Fades them almost away; out of combat they also take no click. |
 | Sound when someone new needs it | On | |
 | Show when solo | On | Just you. Off: only in a group. |
 | Only in combat or when someone needs it | On | Out of combat the frame hides until someone has a debuff you can remove, so it isn't up in town. In combat it's always there. |
