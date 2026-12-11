@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Your Flame Shock on the target, with timers** (**DoTs** page): a bar per debuff, or a timeline across or up where each icon slides toward now. The game draws the timers, so they keep running in dungeon fights where addons can't read the target's debuffs. A debuff you haven't put on shows dim; the last 3 seconds pulse. From LibBound 81-82.
+
 ## 0.3.0
 
 - **Right-click the totem bar's edge to minimize it** into a small dock shared by all Bound addons: click the dock for the list, click a name to bring the bar back, drag it to move it, right-click it to open upward or downward. A right-click on a totem still destroys it. From LibBound 77-80.

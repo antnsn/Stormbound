@@ -31,6 +31,7 @@ Stormbound gives you one button per element with the totem that stands and its t
 - **Press Escape**: beside the game menu you get Astral Recall, Water Breathing, Water Walking and your Hearthstone.
 
 ## Also in it
+- **DoT timers** (DoTs page): your Flame Shock on the target as bars or a timeline, drawn by the game so they keep running in dungeons.
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Maelstrom Weapon**: a painted hammer with a bolt of lightning per charge, in combat too (drawn by the game); at five the lightning moves and a halo flashes. Or the plain icon with pips. Procs page.
