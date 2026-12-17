@@ -80,7 +80,7 @@ Bound.InstallSkin(ns, {
 	skins = { storm = storm },
 	order = { "storm", "blizzard", "flat" },
 	default = "storm",
-	about = { storm = "Slate storm clouds, an electric edge and lightning in the corners." },
+	about = { storm = "Slate storm clouds, an electric edge, lightning corners." },
 })
 Bound.InstallBuffTimers(ns)
 Bound.InstallMinimap(ns)
