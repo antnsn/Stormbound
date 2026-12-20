@@ -22,4 +22,5 @@ Travel.lua
 Cure.lua
 Procs.lua
 Dots.lua
+Stats.lua
 Options.lua
