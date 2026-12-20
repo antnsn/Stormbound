@@ -22,3 +22,4 @@ Stormbound does a few shaman jobs for you. Each page below covers one of them: w
 - [Maelstrom Weapon](maelstrom-weapon.html): your Maelstrom Weapon charges, in combat too, drawn by the game.
 - [Clearcasting](clearcasting.html): Elemental Focus's free spell, in combat too, drawn by the game.
 - [DoT timers](dots.html): your Flame Shock on the target with the time left, as bars.
+- [Stats](stats.html): the stats your spec gears for, in a panel beside the character sheet.
