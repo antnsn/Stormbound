@@ -34,6 +34,7 @@ Stormbound gives you one button per element with the totem that stands and its t
 - **DoT timers** (DoTs page): your Flame Shock on the target as bars, drawn by the game so they keep running in dungeons, and every mob you DoT in a frame of its own with a timer per DoT, your target framed.
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
+- **Show when** (Reminders page): per buff reminder, always, only in a group, or not in a raid.
 - **Maelstrom Weapon**: a painted hammer with a bolt of lightning per charge, in combat too (drawn by the game); at five the lightning moves and a halo flashes. Or the plain icon with pips. Procs page.
 - **Clearcasting (Elemental Focus)**: a painted star of light while your next damage spell is free, in combat too. Procs page, sound optional.
 - **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for. In combat it casts your shield and your weapon imbue, one per press.
