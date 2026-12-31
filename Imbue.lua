@@ -62,6 +62,15 @@ local function HasWeapon()
 	return ok and not ns.IsSecret(id) and id ~= nil
 end
 
+-- In combat the buff key casts the imbue too, after the shield (LibBound 97): first when it is
+-- missing or about to run out.
+ns.combatBuffs[#ns.combatBuffs + 1] = function()
+	local spell = ns.ImbueSpell()
+	if not (ns.db.imbue and spell and HasWeapon()) then return nil end
+	local left, unknown = ns.ImbueLeft()
+	return spell, not unknown and (not left or left <= ns.db.imbueMinutes * 60), true
+end
+
 function M:Update()
 	if not card then return end
 	if ns.unlocked then

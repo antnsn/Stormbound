@@ -21,7 +21,7 @@ Full guide with screenshots: https://antnsn.github.io/Stormbound/
   Reagent and imbue reminders remain active in combat; click-to-cast works out of combat only.
 - **Travel**: press Escape, and beside the game menu you get Astral Recall, Water Breathing,
   Water Walking and your Hearthstone.
-- **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for.
+- **Buff key** (Extras page): out of combat, each press casts the next thing a card asks for. In combat it casts your shield and your weapon imbue, one per press.
 - **Well-Rested and Well Fed** timers, plain-word explanations in tooltips, movable frames
   (`/storm unlock`), three skins (Storm, Blizzard, Flat).
 

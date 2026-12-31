@@ -39,6 +39,27 @@ local function TrackedNames()
 	return longest and { longest } or names
 end
 
+-- The casts that mean the tracked shield is up (the card can't read buffs in a fight). Only the
+-- shield that is tracked: with Water Shield tracked, a Lightning Shield cast says nothing about it.
+-- Lightning and Water Shield only go on you (any cast counts); Earth Shield can go on someone else,
+-- so it counts only right after a press of the buff key in combat, which casts it on you (LibBound 97).
+local SELF_IDS = {}
+for _, list in ipairs({ D.lightningShield, D.waterShield }) do
+	for _, id in ipairs(list) do SELF_IDS[#SELF_IDS + 1] = id end
+end
+local NONE = {}
+local function SelfCastIDs()
+	local t = ns.db.shieldTrack
+	if t == "Any" then return SELF_IDS end
+	if t == "Lightning" then return D.lightningShield end
+	if t == "Water" then return D.waterShield end
+	return NONE
+end
+local function KeyCastIDs()
+	local t = ns.db.shieldTrack
+	return (t == "Any" or t == "Earth") and ns.db.shieldChoice == "Earth" and D.earthShield or NONE -- only when the key casts it
+end
+
 local function Active()
 	if ns.db.shieldTrack ~= "Any" then return ns.BestRank(Shield(ns.db.shieldTrack).list) ~= nil end
 	for _, s in ipairs(SHIELDS) do
@@ -54,6 +75,7 @@ ns.MakeBuffTimer({
 	names = TrackedNames,
 	active = Active,
 	cast = function() return ns.ShieldSpell() end,
+	castIDs = SelfCastIDs, keyIDs = KeyCastIDs, duration = 600, -- a cast in a fight: the shield is up (above)
 	explain = ns.Help.shield,
 	goneText = "Missing: click to cast",
 })
