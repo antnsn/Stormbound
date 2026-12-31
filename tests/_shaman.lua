@@ -19,7 +19,8 @@ end
 function M.macroFor(spellName, includeHidden)
 	for _, f in ipairs(wb.frames()) do
 		local m = f:GetAttribute("macrotext")
-		if m and (includeHidden or f.__shown) and m:find(spellName, 1, true) then return f end
+		-- not the buff key: in combat it holds the combat casts, which have no [nocombat] (LibBound 97)
+		if m and (includeHidden or f.__shown) and m:find(spellName, 1, true) and f:GetName() ~= "StormboundBuffKey" then return f end
 	end
 end
 function M.checkCombatMacro(spellName)

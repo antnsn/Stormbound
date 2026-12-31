@@ -39,9 +39,20 @@ When the shield or imbue card shows up is set on the **Shield & imbue** page. Se
 ## Good to know
 
 **Does it work in combat?**
-No. The game does not let addons cast for you in combat, so the key does nothing until combat ends.
+Only for your own buffs: see [In combat](#in-combat). The rest of what the key does waits until combat ends.
 
 **It doesn't drop totems.**
 Totems are on the [totem bar](totem-bar.html), not on the buff key.
 
 **Setting the key in combat** isn't possible: the button says "leave combat first."
+
+## In combat
+
+In a fight each press casts your shield and your weapon imbue on you (for example Lightning Shield, then Windfury Weapon). The other things the key does wait for the fight to end.
+
+- Each press casts **one** buff. The order is set before the fight: first the buffs that were missing or about to run out, then the rest.
+- The game hides your buffs from addons in combat and does not let an addon change a key then. So the key can't skip a buff you already have: it casts it again, for what it costs.
+- A cast the game refuses (not enough mana, or a stronger version already on you) is tried again on the next press; the key does not move on to the next buff.
+- After the last buff it starts again from the first. After the fight it starts from the first too.
+- A buff's card goes away when the key casts it, and comes back after the fight if the buff is not there.
+- A buff with **Show** off is left out.

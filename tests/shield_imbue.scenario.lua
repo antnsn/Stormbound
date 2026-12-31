@@ -18,6 +18,11 @@ if m == "fresh" then
 elseif m == "imbued" then
 	wb.expect("shield up: no card", shield, false)
 	wb.expect("imbue on: no card", imbue, false)
+	-- both up: the buff key's combat casts keep the shield first (LibBound 97)
+	wb.combat(true); wb.advance(1)
+	wb.expect("both up: the shield, then the imbue", wb.frame("StormboundBuffKey"):GetAttribute("macrotext"),
+		"/castsequence [@player] reset=combat Lightning Shield, Flametongue Weapon")
+	wb.combat(false)
 elseif m == "noweapon" then
 	wb.expect("no weapon: no imbue card", imbue, false)
 else
@@ -35,6 +40,10 @@ else
 		wb.combat(true)
 		wb.expect("imbue card stays visible in combat", wb.shown("StormboundImbueFrame"), true)
 		T.checkCombatMacro("Flametongue Weapon")
+		-- the buff key in combat: the shield and the imbue on you, one per press (LibBound 97)
+		wb.advance(1)
+		wb.expect("the buff key casts the shield, then the imbue", wb.frame("StormboundBuffKey"):GetAttribute("macrotext"),
+			"/castsequence [@player] reset=combat Lightning Shield, Flametongue Weapon")
 		wb.check(not wb.frame("StormboundImbueFrame").statusText:GetText():find("click", 1, true), "no combat click prompt")
 		wb.setWeaponEnchant(600, 5)
 		wb.expect("fresh imbue clears reminder during combat", wb.shown("StormboundImbueFrame"), false)
