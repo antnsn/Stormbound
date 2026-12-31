@@ -56,6 +56,7 @@ end
 local M = {}
 ns.modules[#ns.modules + 1] = M
 local card, overlay
+ns.AddReminder("imbue", "Weapon imbue") -- imbueWhen: when the card may show and the buff key casts it (LibBound 98)
 
 local function HasWeapon()
 	local ok, id = pcall(GetInventoryItemID, "player", 16)
@@ -66,7 +67,7 @@ end
 -- missing or about to run out.
 ns.combatBuffs[#ns.combatBuffs + 1] = function()
 	local spell = ns.ImbueSpell()
-	if not (ns.db.imbue and spell and HasWeapon()) then return nil end
+	if not (ns.db.imbue and ns.ShowWhen("imbue") and spell and HasWeapon()) then return nil end
 	local left, unknown = ns.ImbueLeft()
 	return spell, not unknown and (not left or left <= ns.db.imbueMinutes * 60), true
 end
@@ -81,7 +82,7 @@ function M:Update()
 	local spell = ns.ImbueSpell()
 	local show, status, urgent, uncertain = false, nil, false, false
 	local combat = ns.InCombat()
-	if ns.db.imbue and spell and HasWeapon() then
+	if ns.db.imbue and ns.ShowWhen("imbue") and spell and HasWeapon() then
 		local left, unknown, different = ns.ImbueLeft()
 		local action = combat and (": " .. spell) or (": click for " .. spell)
 		if not left and not unknown then
