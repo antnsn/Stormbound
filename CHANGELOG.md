@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.5.0
 
 - **Buff key in combat.** In a fight the key did nothing. Now each press casts your shield and your weapon imbue on you, one per press. The card goes away when the cast lands. From LibBound 97.
 - **Show when, per reminder** (new **Reminders** page): **Always** (default), **Only in a group** (party or raid) or **Hide in raid**. While it says no there is no card, no warning, and the buff key skips it. For Shield, Weapon imbue, Well-Rested, Well Fed and Camp Benefits. From LibBound 98.
+- **Fix: the Cure frame as a list, in a fight.** Its rows tried to change their clicks in a fight, which Forever blocks. They now leave that alone until the fight is over. From LibBound 100.
 
 ## 0.4.0
 

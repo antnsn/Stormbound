@@ -67,6 +67,12 @@ Stormbound is one of the Bound addons, one per class, built on the same core: Li
 
 ## Changelog
 <!-- changelog:start -->
+### 0.5.0
+
+- **Buff key in combat.** In a fight the key did nothing. Now each press casts your shield and your weapon imbue on you, one per press. The card goes away when the cast lands. From LibBound 97.
+- **Show when, per reminder** (new **Reminders** page): **Always** (default), **Only in a group** (party or raid) or **Hide in raid**. While it says no there is no card, no warning, and the buff key skips it. For Shield, Weapon imbue, Well-Rested, Well Fed and Camp Benefits. From LibBound 98.
+- **Fix: the Cure frame as a list, in a fight.** Its rows tried to change their clicks in a fight, which Forever blocks. They now leave that alone until the fight is over. From LibBound 100.
+
 ### 0.4.0
 
 - **Stats beside the character sheet** (new **Stats** page): a panel on the right of the character sheet with the stats your spec gears for (Elemental, Enhancement and Restoration each have their own). It picks the spec from your talent points; on the page you can pick another, and tick any row on or off. Hit reads `5.0% / 8%`: what you have and the cap, green once you reach it (the caps are settings). The first switch on the page, or `/storm stats`, turns the whole panel off. From LibBound 94.
